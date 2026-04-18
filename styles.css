@@ -1,0 +1,23 @@
+.horizontal-notes-active .workspace-split.mod-root {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+}
+
+.horizontal-notes-active .workspace-split.mod-root > .workspace-leaf,
+.horizontal-notes-active .workspace-split.mod-root > .workspace-tabs {
+  flex-shrink: 0;
+}
+
+.horizontal-notes-active .workspace-split.mod-root::-webkit-scrollbar {
+  height: 6px;
+}
+
+.horizontal-notes-active .workspace-split.mod-root::-webkit-scrollbar-thumb {
+  background-color: var(--background-modifier-border);
+  border-radius: 3px;
+}
+
+.horizontal-notes-active .workspace-split.mod-root::-webkit-scrollbar-track {
+  background-color: transparent;
+}

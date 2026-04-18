@@ -1,0 +1,9 @@
+{
+  "id": "horizontal-notes",
+  "name": "Horizontal Notes",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Arrange notes horizontally at regular intervals for wide monitors",
+  "author": "SoloDev",
+  "isDesktopOnly": true
+}
